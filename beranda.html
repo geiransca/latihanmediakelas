@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beranda - FisiQ LMS Fisika SMA</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="beranda.css">
+</head>
+<body>
+
+    <!-- Navbar / Header Atas -->
+    <header class="navbar">
+        <!-- Pojok Kiri Atas: Nama FisiQ -->
+        <div class="brand-logo">
+            <div class="logo-icon">⚛️</div>
+            <div class="logo-info">
+                <strong>FisiQ</strong>
+                <small>Pahami Fenomena, Asah Logika</small>
+            </div>
+        </div>
+
+        <!-- Pojok Kanan Atas: Profil User & Tombol Keluar -->
+        <div class="nav-right">
+            <div class="user-badge">
+                <div class="avatar" id="user-avatar">S</div>
+                <div class="user-detail">
+                    <span id="user-name-display">Siswa SMA</span>
+                    <small id="user-role-display">Kelas XI Fisika</small>
+                </div>
+            </div>
+            <button id="btn-logout" class="btn-logout">Keluar</button>
+        </div>
+    </header>
+
+    <!-- Konten Utama Beranda -->
+    <main class="container">
+        
+        <!-- Banner Sambutan + Animasi Anak Sekolah -->
+        <section class="hero-banner">
+            <div class="hero-text">
+                <span class="tag-pill">✨ SELAMAT DATANG DI BERANDA FISIQ</span>
+                <h1 id="greeting-text">Halo, Sobat Fisika!</h1>
+                <p>
+                    Mari eksplorasi konsep fisika SMA secara interaktif. Pilih menu <strong>Materi</strong> untuk 
+                    memahami konsep, kerjakan <strong>LKPD</strong> untuk menyelidiki fenomena, dan uji pemahamanmu di <strong>Quiz</strong>!
+                </p>
+
+                <!-- 3 Tombol Utama: Materi, LKPD, Quiz -->
+                <div class="action-buttons">
+                    <button class="menu-btn btn-materi" onclick="pilihMenu('Materi')">
+                        <span class="btn-emoji">📚</span>
+                        <div class="btn-label">
+                            <strong>Materi</strong>
+                            <small>Bahan Ajar Multirepresentasi</small>
+                        </div>
+                    </button>
+
+                    <button class="menu-btn btn-lkpd" onclick="pilihMenu('LKPD')">
+                        <span class="btn-emoji">📝</span>
+                        <div class="btn-label">
+                            <strong>LKPD</strong>
+                            <small>Lembar Kerja Peserta Didik</small>
+                        </div>
+                    </button>
+
+                    <button class="menu-btn btn-quiz" onclick="pilihMenu('Quiz')">
+                        <span class="btn-emoji">🏆</span>
+                        <div class="btn-label">
+                            <strong>Quiz</strong>
+                            <small>Asah Logika & Evaluasi</small>
+                        </div>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Animasi Anak Sekolah Cewek Berkerudung & Cowok SMA -->
+            <div class="hero-animation-box">
+                <div class="yellow-circle-bg"></div>
+                <img src="siswa-sma.png" alt="Animasi Siswa SMA Berkerudung dan Laki-laki" class="animated-students">
+                <div class="speech-bubble">Ayo belajar Fluida Statis! 🚀</div>
+            </div>
+        </section>
+
+        <!-- Bagian Fokus Materi: Gambar Fluida Statis -->
+        <section class="fluida-section">
+            <div class="fluida-card">
+                <div class="fluida-image-box">
+                    <img src="kapal-selam.png" alt="Diagram Fluida Statis Hukum Archimedes">
+                </div>
+                <div class="fluida-info">
+                    <span class="bab-badge">TOPIK UTAMA • KELAS XI SMA</span>
+                    <h2>Fluida Statis & Hukum Archimedes</h2>
+                    <p>
+                        Mengapa kapal selam yang terbuat dari logam berat bisa <strong>mengapung</strong>, 
+                        <strong>melayang</strong>, dan <strong>tenggelam</strong> di dalam air laut? 
+                        Pelajari hubungan antara gaya apung ($F_A$), berat benda ($W$), serta massa jenis fluida ($\rho$) melalui representasi gambar, grafik, dan matematis.
+                    </p>
+                    <div class="fluida-quick-links">
+                        <button class="chip-btn chip-blue" onclick="pilihMenu('Materi Fluida Statis')">📖 Buka Materi</button>
+                        <button class="chip-btn chip-yellow" onclick="pilihMenu('LKPD Fluida Statis')">🧪 Kerjakan LKPD</button>
+                        <button class="chip-btn chip-cream" onclick="pilihMenu('Quiz Fluida Statis')">⚡ Mulai Quiz</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer dengan Nama Tim Pembuat -->
+    <footer class="footer">
+        <p>Dikembangkan dengan penuh semangat oleh Tim Penyusun <strong>FisiQ</strong>:</p>
+        <div class="creators-list">
+            <span>Geitsha</span> • 
+            <span>Salwa</span> • 
+            <span>Zahro</span> • 
+            <span>Khairunnisa</span>
+        </div>
+    </footer>
+
+    <script src="beranda.js"></script>
+</body>
+</html>

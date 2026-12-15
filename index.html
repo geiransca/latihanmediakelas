@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FisiQ - Pahami Fenomena, Asah Logika</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar / Header -->
+    <header class="navbar">
+        <div class="logo">
+            <div class="logo-badge">⚛️</div>
+            <div class="logo-text">
+                <strong>FisiQ</strong>
+                <small>Pahami Fenomena, Asah Logika</small>
+            </div>
+        </div>
+
+        <div class="nav-actions">
+            <button id="theme-toggle" class="btn-icon" title="Ganti Mode Terang/Gelap">🌙</button>
+            <button id="open-login" class="btn-login">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4"></path>
+                    <polyline points="10 17 15 12 10 7"></polyline>
+                    <line x1="15" y1="12" x2="3" y2="12"></line>
+                </svg>
+                Login
+            </button>
+        </div>
+    </header>
+
+    <!-- Konten Utama (Hero Section) -->
+    <main class="hero">
+        <div class="hero-content">
+            <span class="badge-sma">LMS FISIKA JENJANG SMA</span>
+            <h1>Pahami Fenomena,<br><span>Asah Logika</span></h1>
+            <p>
+                <strong>FisiQ</strong> adalah platform pembelajaran fisika interaktif khusus siswa dan guru SMA. 
+                Eksplorasi konsep fisika melalui simulasi fenomena nyata, bahan ajar multirepresentasi, 
+                latihan soal bernalar, serta forum diskusi kelas dalam satu tempat.
+            </p>
+            <div class="hero-cta">
+                <button id="cta-login" class="btn-mulai">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4"></path>
+                        <polyline points="10 17 15 12 10 7"></polyline>
+                        <line x1="15" y1="12" x2="3" y2="12"></line>
+                    </svg>
+                    Masuk ke Kelas Fisika
+                </button>
+            </div>
+        </div>
+
+        <!-- Bagian Visual Kanan -->
+        <div class="hero-visual">
+            <div class="visual-wrapper">
+                <!-- Pastikan file gambar bernama siswa-sma.png ada di folder yang sama -->
+                <img src="siswa-sma.png" alt="Siswa SMA FisiQ" class="img-siswa">
+                
+                <!-- Pastikan file gambar bernama kapal-selam.png ada di folder yang sama -->
+                <div class="floating-physics-card">
+                    <img src="kapal-selam.png" alt="Fenomena Fluida Statis Kapal Selam">
+                    <div class="physics-caption">
+                        <span>Modul Interaktif • Kelas XI</span>
+                        <strong>Hukum Archimedes & Fluida</strong>
+                        <small>Analisis gaya apung pada kondisi mengapung, melayang, dan tenggelam.</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Pop-up Form Login -->
+    <div id="login-modal" class="modal">
+        <div class="modal-content">
+            <span id="close-login" class="close-btn">&times;</span>
+            
+            <div class="modal-header">
+                <h2>Masuk ke FisiQ</h2>
+                <p>Pahami Fenomena, Asah Logika</p>
+            </div>
+
+            <div class="role-selector">
+                <button type="button" class="role-btn active" data-role="siswa">Siswa SMA</button>
+                <button type="button" class="role-btn" data-role="guru">Guru Fisika</button>
+            </div>
+            
+            <form id="form-login-fisiq">
+                <div class="form-group">
+                    <label for="username" id="label-id">NISN / Email Siswa</label>
+                    <input type="text" id="username" placeholder="Masukkan NISN atau email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Kata Sandi</label>
+                    <input type="password" id="password" placeholder="Masukkan kata sandi" required>
+                </div>
+
+                <div class="form-options">
+                    <label><input type="checkbox"> Ingat saya</label>
+                    <a href="#">Lupa sandi?</a>
+                </div>
+
+                <button type="submit" class="btn-submit">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4"></path>
+                        <polyline points="10 17 15 12 10 7"></polyline>
+                        <line x1="15" y1="12" x2="3" y2="12"></line>
+                    </svg>
+                    Masuk Sekarang
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
